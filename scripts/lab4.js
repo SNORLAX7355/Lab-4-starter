@@ -31,7 +31,7 @@ function discountPrices(prices, discount) {
     let discountedPrice = 0
 
     if (length == 0) return false;
-    if (!prices.isArray() || typeof(discount) !== 'number') return false;
+    if (!Array.isArray(prices) || typeof(discount) !== 'number') return false;
 
     for(let i = 0; i < length; i++) {
         discountedPrice = prices[i] * (1 - discount);
